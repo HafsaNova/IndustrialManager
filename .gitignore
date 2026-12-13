@@ -1,0 +1,15 @@
+# Java build output
+/build/
+/out/
+*.class
+
+# Generated application exports
+/equipements.csv
+/Rapport_Industriel.txt
+
+# IDE / OS files
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db

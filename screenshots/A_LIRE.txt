@@ -1,0 +1,1 @@
+Ajoutez ici les captures d'écran réelles de votre exécution. Les noms attendus sont indiqués dans tests/SCENARIOS_DE_TEST.md.
